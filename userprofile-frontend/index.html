@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="/user/1">User 1</a>
+            <a href="/user/2">User 2</a>
+            <a href="/user/3">User 3</a>
+            <a href="/user/4">User 4</a>
+            <a href="/user/5">User 5</a>
+            <a href="/user/6">User 6</a>
+            <a href="/user/7">User 7</a>
+            <a href="/user/8">User 8</a>
+            <a href="/user/9">User 9</a>
+            <a href="/user/10">User 10</a>
+            <a href="/user/999">Pikachu</a>
+        </nav>
+
+        <h1>User Profile</h1>
+
+        <div id="error-message" class="error-message">
+            <h2>User not found</h2>
+            <p>This user does not exist. Please select a valid user from the toolbar above.</p>
+        </div>
+
+        <div class="profile">
+            <img id="profile-image" class="profile-picture" src="profile-picture.jpg" alt="Avatar of user">
+            <section class="user-details">
+                <h2 class="full-name"></h2>
+                <div class="personal-info">
+                    <div id="username" class="info-field">
+                        <h4 class="label"><strong>Username:</strong></h4>
+                        <h4 id="username-content" class="label-content"></h4>
+                    </div>
+                    <div id="Email" class="info-field">
+                        <h4 class="label"><strong>Email:</strong></h4>
+                        <h4 id="email-content" class="label-content"></h4>
+                    </div>
+                    <div id="Bio" class="info-field">
+                        <h4 class="label"><strong>Bio:</strong></h4>
+                        <h4 id="bio-content" class="label-content"></h4>
+                    </div>
+                </div>
+            </section>
+
+            <section class="user-posts">
+                <h2>Posts</h2>
+                <hr>
+                <div class="posts-list">
+                    <!-- Posts will be dynamically inserted here -->
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
